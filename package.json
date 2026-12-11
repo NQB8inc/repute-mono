@@ -1,0 +1,20 @@
+{
+  "name": "repute-mono",
+  "version": "1.0.0",
+  "description": "Repute Mono: a free, open source monospace font with box drawing, blocks and braille. TTF, OTF and WOFF2.",
+  "keywords": ["font", "monospace", "monospaced font", "coding font", "terminal font", "box drawing", "typeface", "woff2", "ofl"],
+  "homepage": "https://joinrepute.com/font",
+  "repository": { "type": "git", "url": "git+https://github.com/NQB8inc/repute-mono.git" },
+  "bugs": "https://github.com/NQB8inc/repute-mono/issues",
+  "license": "OFL-1.1",
+  "author": "Repute (https://joinrepute.com)",
+  "style": "index.css",
+  "main": "index.css",
+  "files": ["index.css", "fonts", "OFL.txt", "README.md"],
+  "exports": {
+    ".": "./index.css",
+    "./index.css": "./index.css",
+    "./fonts/*": "./fonts/*",
+    "./OFL.txt": "./OFL.txt"
+  }
+}

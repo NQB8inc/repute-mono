@@ -1,0 +1,22 @@
+/* Repute Mono. SIL Open Font License 1.1. https://joinrepute.com/font */
+@font-face {
+  font-family: "Repute Mono";
+  font-style: normal;
+  font-weight: ;
+  font-display: swap;
+  src: url("./fonts/ReputeMono-Regular 400.woff2") format("woff2"), url("./fonts/ReputeMono-Regular 400.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Repute Mono";
+  font-style: normal;
+  font-weight: ;
+  font-display: swap;
+  src: url("./fonts/ReputeMono-Medium 500.woff2") format("woff2"), url("./fonts/ReputeMono-Medium 500.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Repute Mono";
+  font-style: normal;
+  font-weight: ;
+  font-display: swap;
+  src: url("./fonts/ReputeMono-Bold 700.woff2") format("woff2"), url("./fonts/ReputeMono-Bold 700.ttf") format("truetype");
+}
